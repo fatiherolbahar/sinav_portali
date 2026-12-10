@@ -19,6 +19,13 @@ window.COURSES_MANIFEST = [
     file: 'data/sistem-analizi.js'
   },
   {
+    id: 'sistem-analizi-final',
+    name: 'Sistem Analizi ve Tasarımı Final',
+    questionCount: 91,
+    categories: ['Tümü'],
+    file: 'data/sistem-analizi-final.js'
+  },
+  {
     id: 'populer-kultur',
     name: 'Popüler Kültür ve Medya',
     type: 'reading',
