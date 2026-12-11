@@ -6,9 +6,9 @@
 window.COURSES_MANIFEST = [
   {
     id: 'bilgisayar-becerileri',
-    name: 'Bilgisayar Becerileri (Word & Excel)',
-    questionCount: 79,
-    categories: ['Tümü', 'Word', 'Excel'],
+    name: 'Bilgisayar Becerileri (Word, Excel & PowerPoint)',
+    questionCount: 137,
+    categories: ['Tümü', 'Word', 'Excel', 'PowerPoint'],
     file: 'data/bilgisayar-becerileri.js'
   },
   {
